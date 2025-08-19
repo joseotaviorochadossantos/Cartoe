@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternar Cartões Pares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Checkboxes ocultos para alternar cada par -->
+    <input type="checkbox" id="alternar12" hidden>
+    <input type="checkbox" id="alternar34" hidden>
+    <input type="checkbox" id="alternar56" hidden>
+
+    <main class="cartoes">
+        <!-- Par 1/2 -->
+        <article class="cartao cartao1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6UJv8psXw8OTvoI6v011mndPLK3-ymvqY2Q&s" alt="Cristo Redentor">
+            <div class="texto">
+                <h3>Cristo Redentor</h3>
+                <p>Um dos monumentos mais famosos do Brasil.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    O Cristo Redentor está localizado no topo do Morro do Corcovado, no Rio de Janeiro. Possui 30 metros de altura e é considerado uma das sete maravilhas do mundo moderno.
+                </div>
+            </div>
+        </article>
+        <article class="cartao cartao2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNYy9Wr5GO5DJF-z-OFZPzL2mQifrfAOCXxw&s" alt="Lençóis Maranhenses">
+            <div class="texto">
+                <h3>Lençóis Maranhenses</h3>
+                <p>Um espetáculo natural do Maranhão.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    Os Lençóis Maranhenses são conhecidos por suas dunas de areia branca e lagoas cristalinas, formando uma paisagem única e deslumbrante durante a estação das chuvas.
+                </div>
+            </div>
+        </article>
+        <!-- Par 3/4 -->
+        <article class="cartao cartao3">
+            <img src="https://www.voltologo.net/wp-content/uploads/2024/02/praias-maragogi-sao-bento.jpg.webp" alt="Praia de Maragogi">
+            <div class="texto">
+                <h3>Praia de Maragogi</h3>
+                <p>O Caribe brasileiro em Alagoas.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    Maragogi é famosa por suas águas cristalinas, piscinas naturais e recifes de corais, sendo um dos principais destinos turísticos do nordeste brasileiro.
+                </div>
+            </div>
+        </article>
+        <article class="cartao cartao4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt1EpOc81IG_v_1hPDC7XkwvcyYUeuSJIMdg&s" alt="Cataratas do Iguaçu">
+            <div class="texto">
+                <h3>Cataratas do Iguaçu</h3>
+                <p>Uma das maiores quedas d'água do mundo.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    As Cataratas do Iguaçu são um conjunto de cerca de 275 quedas d’água no rio Iguaçu, localizadas entre o Brasil e a Argentina, no Parque Nacional do Iguaçu.
+                </div>
+            </div>
+        </article>
+        <!-- Par 5/6 -->
+        <article class="cartao cartao5">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Abismo_Anhumas%2C_Bonito%2C_MS.JPG" alt="Bonito - MS">
+            <div class="texto">
+                <h3>Bonito - MS</h3>
+                <p>Destino de ecoturismo e águas cristalinas.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    Bonito, no Mato Grosso do Sul, é conhecido pelas suas águas transparentes, grutas, cachoeiras e vida selvagem, ideal para amantes da natureza e aventura.
+                </div>
+            </div>
+        </article>
+        <article class="cartao cartao6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLX6fYtCrrFPRtMofzwKrsJCl8sX_py0ccNw&s" alt="Fernando de Noronha">
+            <div class="texto">
+                <h3>Fernando_de_Noronha</h3>
+                <p>Um paraíso ecológico no Brasil.</p>
+                <button onclick="mostrarDescricao(this)">Saiba mais</button>
+                <div class="descricao-extra" style="display: none;">
+                    O arquipélago de Fernando de Noronha é famoso por suas praias paradisíacas, vida marinha rica e paisagens deslumbrantes, sendo Patrimônio Mundial da UNESCO.
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Labels para alternar cada par -->
+    <label class="alternar" for="alternar12">Alternar 1/2</label>
+    <label class="alternar" for="alternar34">Alternar 3/4</label>
+    <label class="alternar" for="alternar56">Alternar 5/6</label>
+
+    <script>
+        function mostrarDescricao(botao) {
+            const descricao = botao.nextElementSibling;
+            if (descricao.style.display === 'none' || descricao.style.display === '') {
+                descricao.style.display = 'block';
+                botao.textContent = 'Mostrar menos';
+            } else {
+                descricao.style.display = 'none';
+                botao.textContent = 'Saiba mais';
+            }
+        }
+    </script>
+</body>
+</html>
